@@ -1,0 +1,3 @@
+The original post linked a frozen proof archive. Intake attempt 1 read two top-level files and reported a missing ccs.json. This release includes the original twenty independently generated coordinate boxes as a regular file at submission/ccs.json. The local official checker certified all twenty again. See check_output.txt.
+
+The local follow-up covered four reflection cases and the half-turn case. Early budget-limited runs are documented separately from the completed covers. For the step-by-step research record and replay commands, open wide-census-dec03/README.md and symmetry-note.md in the follow-up archive.

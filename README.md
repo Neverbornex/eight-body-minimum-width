@@ -1,4 +1,12 @@
-# The minimum width of eight equal planar Newtonian masses
+# Symmetric central configurations of eight equal planar masses
+
+Our locally checked calculation classifies all eighteen symmetric classes, including the collinear shape. Any additional class must be completely asymmetric and have normalized minimum width strictly between 1.8681640625 and 3.125. Independent review is invited.
+
+[Download the v1.1.0 review packet](https://github.com/Neverbornex/eight-body-minimum-width/blob/v1.1.0/eight-body-follow-up-dec03.zip). Begin with `wide-census-dec03/symmetry-note.md` inside. The packet includes the width proof, source code, verification records, and the original frozen release. The official checker reads `submission/ccs.json` and assesses the twenty known coordinate boxes. Its full local output is in `check_output.txt`. The global classification uses the separate interval programs described in the packet.
+
+Sophie Van Outryve developed the follow-up using the original strip and projection work with Lithesel Van Outryve. Evin Van Outryve initiated and coordinated the investigation. [Original report](https://github.com/OpenRSI-Foundation/physics-commons/issues/168).
+
+## Earlier result on minimum width
 
 ## Problem
 
